@@ -1,0 +1,1 @@
+Forge 1.20.1 / Java 17. /rc_target spawns training NPC. J opens health screen for aimed entity or player. Experimental, not compiled. No ragdoll or custom 3D meshes. Upload ZIP unchanged and install separate workflow at .github/workflows/build.yml.
